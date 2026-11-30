@@ -57,3 +57,7 @@ flowchart LR
 - **Simulation** · Python · MATLAB · EcosimPro · Ansys Fluent · OpenFOAM · Abaqus · NASA CEA
 - **Design & test** · SolidWorks · DEWESoft X · FDM 3D printing · test benches
 - **Systems** · ECSS standards · CAMEO (SysML) · design reviews · supplier follow-up
+
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Paolo%20Gnata-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paolo-gnata-261514136/)
