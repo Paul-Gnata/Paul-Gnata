@@ -42,7 +42,7 @@ Liquid propulsion systems engineer at [AVIO](https://www.avio.com). MSc in Aeron
   </tr>
   <tr>
     <td>Chimæra on the test stand, June 2022.</td>
-    <td>Critical Design Review at Politecnico di Milano: thermal analyses. <!-- TODO: date --></td>
+    <td>Gemini Critical Design Review at Politecnico di Milano, December 2022: thermal analyses.</td>
     <td>Furia cold flow test, March 2023.</td>
     <td>Furia static fire, May 2023: at the data acquisition station.</td>
   </tr>
@@ -53,10 +53,10 @@ Liquid propulsion systems engineer at [AVIO](https://www.avio.com). MSc in Aeron
     <td><img src="images/gallery/idewe1-presentation.jpg" alt="I-DEWE 1 presentation"></td>
   </tr>
   <tr>
-    <td>Propulsion team at Roccaraso. <!-- TODO: date --></td>
-    <td>Gemini recovery. <!-- TODO: place and date --></td>
-    <td>Skyward team at EuRoC 2023, Constância.</td>
-    <td>I-DEWE 1 presented at DEWESoft headquarters, Slovenia.</td>
+    <td>Propulsion team at Roccaraso, September 2023.</td>
+    <td>Gemini recovery at Roccaraso, September 2023.</td>
+    <td>Skyward team at EuRoC 2023, Constância, October 2023.</td>
+    <td>I-DEWE 1 presented by Alberto Boffi at DEWESoft headquarters, Slovenia.</td>
   </tr>
 </table>
 </details>
