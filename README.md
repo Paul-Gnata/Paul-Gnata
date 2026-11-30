@@ -8,7 +8,7 @@ Liquid propulsion systems engineer at [AVIO](https://www.avio.com). MSc in Aeron
 |---|---|
 | [crater-motor-toolkit](https://github.com/Paul-Gnata/crater-motor-toolkit) | Grain optimisation (genetic algorithm) and internal ballistics of a KNSB solid motor, for a fin-controlled rocket built as a side project with ex-Skyward friends. |
 | [blowDownModel](https://github.com/Paul-Gnata/blowDownModel) | Pressure and temperature of a high-pressure N₂ tank during pulsed discharge, with heat exchange through a composite wall. Python, CoolProp. |
-| [kitchen-extraction-hood](https://github.com/Paul-Gnata/kitchen-extraction-hood) | SolidWorks project of a kitchen hood: 3D-printed radial fan and volute, 48 V DC motor, speed control. |
+| [kitchen-extraction-hood](https://github.com/Paul-Gnata/kitchen-extraction-hood) | SolidWorks project of a kitchen hood: 3D-printed radial fan and volute, 48 V DC motor, speed control. The v3 fan is designed with OpenFOAM CFD. |
 
 ## Other work
 
