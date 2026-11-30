@@ -15,7 +15,20 @@ Liquid propulsion systems engineer at [AVIO](https://www.avio.com). MSc in Aeron
 - **AVIO** (2024–): liquid propulsion module and cold-gas attitude control system of a launcher. Supplier reviews, acceptance tests, EcosimPro models checked against test data.
 - **MSc thesis** (PoliMi, 2024): 1D model of regenerative and film cooling for liquid rocket engines, in MATLAB, compared with literature results on the Vulcain engine.
 - **I-DEWE 1** (DEWESoft, 2023–2024): exhibition rocket mock-up built in a team of four. I did the support structure FEA and the smoke machine.
-- **Skyward Experimental Rocketry** (2020–2023): hybrid rocket engines Chimæra and Furia (ABS + N₂O). Test bench, static fires, data analysis. Furia flew on Gemini at EuRoC 2023.
+- **Skyward Experimental Rocketry** (2020–2023): hybrid rocket engines Chimæra and Furia (ABS + N₂O). Test bench, static fires, data analysis. Furia flew on Gemini, which took part in EuRoC 2023.
+
+<table>
+  <tr>
+    <td width="40%"><img src="images/furia-static-fire.jpg" alt="Furia static fire test"></td>
+    <td width="20%"><img src="images/gemini-flight.jpg" alt="Gemini in flight"></td>
+    <td width="40%"><img src="images/idewe1-assembly.jpg" alt="I-DEWE 1 assembly"></td>
+  </tr>
+  <tr>
+    <td>Furia static fire test, April 2023.</td>
+    <td>Gemini in flight, <!-- TODO: place and date --></td>
+    <td>I-DEWE 1 assembly at DEWESoft Italy.</td>
+  </tr>
+</table>
 
 ## Tools
 
