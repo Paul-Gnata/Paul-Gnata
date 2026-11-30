@@ -25,10 +25,41 @@ Liquid propulsion systems engineer at [AVIO](https://www.avio.com). MSc in Aeron
   </tr>
   <tr>
     <td>Furia static fire test, April 2023.</td>
-    <td>Gemini on the launch rail, <!-- TODO: place and date --></td>
+    <td>Gemini on the launch rail, Santa Margarida Military Camp, Constância, Portugal, October 2023.</td>
     <td>I-DEWE 1 assembly at DEWESoft Italy.</td>
   </tr>
 </table>
+
+<details>
+<summary><b>More photos</b></summary>
+<br>
+<table>
+  <tr>
+    <td width="25%"><img src="images/gallery/chimaera-test-stand.jpg" alt="Chimæra on the test stand"></td>
+    <td width="25%"><img src="images/gallery/cdr.jpg" alt="Critical Design Review"></td>
+    <td width="25%"><img src="images/gallery/furia-cold-flow.jpg" alt="Furia cold flow test"></td>
+    <td width="25%"><img src="images/gallery/furia-daq.jpg" alt="Furia static fire, data acquisition"></td>
+  </tr>
+  <tr>
+    <td>Chimæra on the test stand, June 2022.</td>
+    <td>Critical Design Review at Politecnico di Milano: thermal analyses. <!-- TODO: date --></td>
+    <td>Furia cold flow test, March 2023.</td>
+    <td>Furia static fire, May 2023: at the data acquisition station.</td>
+  </tr>
+  <tr>
+    <td><img src="images/gallery/propulsion-team.jpg" alt="Propulsion team at Roccaraso"></td>
+    <td><img src="images/gallery/gemini-recovery.jpg" alt="Gemini recovery"></td>
+    <td><img src="images/gallery/euroc-team.jpg" alt="Skyward team at EuRoC 2023"></td>
+    <td><img src="images/gallery/idewe1-presentation.jpg" alt="I-DEWE 1 presentation"></td>
+  </tr>
+  <tr>
+    <td>Propulsion team at Roccaraso. <!-- TODO: date --></td>
+    <td>Gemini recovery. <!-- TODO: place and date --></td>
+    <td>Skyward team at EuRoC 2023, Constância.</td>
+    <td>I-DEWE 1 presented at DEWESoft headquarters, Slovenia.</td>
+  </tr>
+</table>
+</details>
 
 ## Tools
 
