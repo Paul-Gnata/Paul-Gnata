@@ -19,9 +19,9 @@ Liquid propulsion systems engineer at [AVIO](https://www.avio.com). MSc in Aeron
 
 <table>
   <tr>
-    <td width="40%"><img src="images/furia-static-fire.jpg" alt="Furia static fire test"></td>
-    <td width="20%"><img src="images/gemini-rail.jpg" alt="Gemini on the launch rail"></td>
-    <td width="40%"><img src="images/idewe1-assembly.jpg" alt="I-DEWE 1 assembly"></td>
+    <td width="36%"><img src="images/furia-static-fire.jpg" alt="Furia static fire test"></td>
+    <td width="28%"><img src="images/gemini-rail.jpg" alt="Gemini on the launch rail"></td>
+    <td width="36%"><img src="images/idewe1-assembly.jpg" alt="I-DEWE 1 assembly"></td>
   </tr>
   <tr>
     <td>Furia static fire test, April 2023.</td>
