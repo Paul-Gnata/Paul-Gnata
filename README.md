@@ -41,7 +41,7 @@ flowchart LR
 
 | Project | Problem | How | Outcome |
 |---|---|---|---|
-| [**crater-motor-toolkit**](https://github.com/Paul-Gnata/crater-motor-toolkit) | Size the KNSB solid motor of the *Crater* rocket | Internal ballistics ODEs + CEA tables + genetic algorithm over grain geometry and chamber pressure | Ø40 × 150 mm grain, ~296 Ns, 1.6 s burn; thrust and mass curves exported for flight simulation |
+| [**crater-motor-toolkit**](https://github.com/Paul-Gnata/crater-motor-toolkit) | Size the KNSB grain of *Crater*, a fin-controlled rocket built by ex-Skyward friends as a side project | Internal ballistics ODEs + CEA tables + genetic algorithm over grain geometry and chamber pressure | Ø40 × 150 mm grain, ~296 Ns, 1.6 s burn; thrust and mass curves exported for flight simulation |
 | [**blowDownModel**](https://github.com/Paul-Gnata/blowDownModel) | Predict pressure and temperature of a high-pressure N₂ tank during pulsed firing | Real-gas properties (CoolProp) + lumped thermal network of a composite tank wall | Heat-transfer law calibrated on measured tank temperature |
 | [**kitchen-extraction-hood**](https://github.com/Paul-Gnata/kitchen-extraction-hood) | A quiet, powerful hood that fits my kitchen | SolidWorks design, volute CFD iterations, FDM printing, 48 V DC drive with RPM control | Designed from scratch, printed and wired at home |
 
